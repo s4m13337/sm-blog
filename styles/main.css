@@ -1,0 +1,88 @@
+/* Mobile display */
+body{
+    background-color: #eee;
+    font-family: Tahoma, Verdana, Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.container{
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.title{
+    text-align: center;
+}
+
+.title h1{
+    margin: 0;
+    padding: 10px 0;
+}
+
+.navbar{
+    text-align: center;
+}
+
+.navbar ul{
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+}
+
+.navbar li{
+    display: inline-block;
+}
+
+.navbar a{
+    color: white;
+    text-decoration: none;
+    margin: 1px;
+    padding: 10px;
+    border-radius: 10px;
+    background-image: linear-gradient(darkgrey, grey);
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+li .active{
+    background-image: linear-gradient(blue, lightblue);
+}
+
+.flex-wrapper{
+    display: flex;
+    min-height: 85vh;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.content{
+    margin: 10px;
+    padding: 10px;
+}
+
+.footer{
+    margin: 5px;
+    padding: 5px;
+    text-align: center;
+}
+
+/* Desktop screens */
+@media only screen and (min-width: 768px){
+    .container{
+        width: 800px;
+    }
+
+    .navbar li{
+        margin: 5px;
+        padding: 5px;
+    }
+
+    .navbar a:hover{
+        background-image: linear-gradient(grey, darkgrey);
+    }
+
+    .navbar a:active{
+        background-image: linear-gradient(blue, lightblue);
+    }
+
+}
